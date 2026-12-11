@@ -4,7 +4,7 @@ Hands-on Linux administration labs in VMware, starting with troubleshooting Cent
 
 I troubleshot a CentOS VM in VMware that wasn't getting an IPv4 address. CentOS detected the ens33 network interface, but it only showed the MAC address. I identified the active Wi-Fi adapter on my Windows laptop and configured VMware to bridge directly to it. I then verified that CentOS received an IPv4 address using the *ip a* command, then confirmed the fix by connecting to the VM over SSH from Windows Command Prompt. 
 
-<img width="865" height="559" alt="Screenshot 2026-12-10 193128" src="https://github.com/user-attachments/assets/31e8763f-e9d8-4960-8131-b929bb3fc8cc" />
+<img width="838" height="383" alt="Screenshot 2026-12-10 202851" src="https://github.com/user-attachments/assets/05012ced-f587-42e3-81c1-76c25eb11d56" />
 
 <img width="593" height="520" alt="Screenshot 2026-12-10 195025" src="https://github.com/user-attachments/assets/6db4333c-e8e3-4982-adb5-57bb2dd8d803" />
 
